@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bq3k7xw2ml5ra"]
+
+[ext_resource type="Script" uid="uid://dejvtccr4l4xc" path="res://Scripts/Belt.cs" id="1_belt"]
+[ext_resource type="Texture2D" uid="uid://dtcple2d0n7kw" path="res://TileMap/conveyers/conveyerStraight.png" id="2_tex"]
+
+[node name="Belt" type="Node2D" unique_id=1093874521]
+script = ExtResource("1_belt")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1675402398]
+texture = ExtResource("2_tex")

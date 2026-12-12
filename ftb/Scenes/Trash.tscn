@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c8pd1nf4ty6eo"]
+
+[ext_resource type="Script" uid="uid://btfjclolysdbl" path="res://Scripts/Trash.cs" id="1_trash"]
+[ext_resource type="Texture2D" uid="uid://qn1ugncl1g8l" path="res://TileMap/trash.png" id="2_tex"]
+
+[node name="Trash" type="Node2D" unique_id=842157306]
+script = ExtResource("1_trash")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1960314877]
+texture = ExtResource("2_tex")

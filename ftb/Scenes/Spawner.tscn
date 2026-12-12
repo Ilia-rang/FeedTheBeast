@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c3hm4bib0rr85"]
+
+[ext_resource type="Script" uid="uid://ble64ku0ws7st" path="res://Scripts/Spawner.cs" id="1_yp5lu"]
+[ext_resource type="PackedScene" uid="uid://dk2hv6s0jw3ub" path="res://Scenes/Item.tscn" id="2_item"]
+[ext_resource type="Texture2D" uid="uid://be3hmqakmya81" path="res://TileMap/spawner.png" id="3_tex"]
+
+[node name="Spawner" type="Node2D" unique_id=570425542]
+script = ExtResource("1_yp5lu")
+ItemScene = ExtResource("2_item")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1418820367]
+rotation = 3.1415927
+texture = ExtResource("3_tex")

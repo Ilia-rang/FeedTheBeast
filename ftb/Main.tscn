@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cifxsjxmnhyw"]
+
+[ext_resource type="PackedScene" uid="uid://bidw2pg1ipamx" path="res://Player.tscn" id="1_idj7w"]
+[ext_resource type="Script" uid="uid://d1ti7n5mm0o85" path="res://Scripts/Factory.cs" id="2_factory"]
+[ext_resource type="PackedScene" uid="uid://bq3k7xw2ml5ra" path="res://Scenes/Belt.tscn" id="3_belt"]
+[ext_resource type="PackedScene" uid="uid://c3hm4bib0rr85" path="res://Scenes/Spawner.tscn" id="4_spawner"]
+[ext_resource type="PackedScene" uid="uid://c8pd1nf4ty6eo" path="res://Scenes/Trash.tscn" id="5_trash"]
+
+[node name="Main" type="Node2D" unique_id=1899531243]
+script = ExtResource("2_factory")
+BeltScene = ExtResource("3_belt")
+SpawnerScene = ExtResource("4_spawner")
+TrashScene = ExtResource("5_trash")
+
+[node name="Player" parent="." unique_id=753301949 instance=ExtResource("1_idj7w")]
+position = Vector2(3047, 2058)
+
+[node name="DemoSpawner" parent="." unique_id=1963801421 instance=ExtResource("4_spawner")]
+position = Vector2(2848, 2016)
+
+[node name="DemoBelts" type="Node2D" parent="." unique_id=1634589352]
+
+[node name="DemoBelt1" parent="DemoBelts" unique_id=339035548 instance=ExtResource("3_belt")]
+position = Vector2(2912, 2016)
+
+[node name="DemoBelt2" parent="DemoBelts" unique_id=765895276 instance=ExtResource("3_belt")]
+position = Vector2(2976, 2016)
+
+[node name="DemoBelt3" parent="DemoBelts" unique_id=343085944 instance=ExtResource("3_belt")]
+position = Vector2(3040, 2016)
+
+[node name="DemoBelt4" parent="DemoBelts" unique_id=958046137 instance=ExtResource("3_belt")]
+position = Vector2(3104, 2016)
+rotation = 1.5707964
+
+[node name="DemoBelt5" parent="DemoBelts" unique_id=962700396 instance=ExtResource("3_belt")]
+position = Vector2(3104, 2080)
+rotation = 1.5707964
+
+[node name="DemoBelt6" parent="DemoBelts" unique_id=1823518582 instance=ExtResource("3_belt")]
+position = Vector2(3104, 2144)
+
+[node name="DemoBelt7" parent="DemoBelts" unique_id=1570222783 instance=ExtResource("3_belt")]
+position = Vector2(3168, 2144)
+
+[node name="DemoTrash" parent="." unique_id=1813412901 instance=ExtResource("5_trash")]
+position = Vector2(3232, 2144)
+
+[node name="ItemLayer" type="Node2D" parent="." unique_id=1129384756]
+z_index = 10
+
+[node name="Ghost" type="Sprite2D" parent="." unique_id=1547290318]
+modulate = Color(1, 1, 1, 0.55)
+z_index = 20
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=368104925]
+
+[node name="Label" type="Label" parent="HUD" unique_id=1873625041]
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 52.0
+offset_bottom = 31.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+metadata/_edit_use_anchors_ = true
